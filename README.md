@@ -1,4 +1,4 @@
-<p align="right"><b>Patina is free. Please support it:</b> <a href="https://ko-fi.com/kim20913944">Ko-fi</a> · <a href="https://www.patreon.com/c/sparkles1/membership">Patreon</a></p>
+<p align="right"><b>Patina is free. </p>
 
 # Patina
 
