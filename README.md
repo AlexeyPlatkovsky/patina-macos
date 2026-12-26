@@ -2,6 +2,8 @@
 
 # Patina
 
+> **macOS (Apple Silicon) supported.** This fork of [Kim2091/patina-toolset](https://github.com/Kim2091/patina-toolset) 1.0.2 adds the Metal backend: textures, meshes, exports and props (`Blender.app`) run on macOS. Everything else is the original project under the same licence.
+
 **Patina** is a free, open-source toolset for making PBR textures and meshes with LLMs (Claude Code, Codex, Cursor, and others), **without using diffusion**, and with full control by the artist.
 
 ### Why?
@@ -28,8 +30,8 @@ You need [uv](https://docs.astral.sh/uv/) and a graphics card with a Vulkan driv
 (Mesa lavapipe on Linux), only slower.
 
 ```
-git clone https://github.com/Kim2091/patina-toolset
-cd patina-toolset
+git clone https://github.com/AlexeyPlatkovsky/patina-macos
+cd patina-macos
 uv sync --extra mcp
 uv run patina sheet presets/old_brick_wall.pat -o brick.png
 ```
